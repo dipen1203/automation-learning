@@ -1,0 +1,2 @@
+192.168.4.111,terminal len 0,config t,int gi0/0,no shut,exit,exit,show ip int brie,show run int gi0/0,,,,,
+192.168.4.121,terminal len 0,config t,int lo0,ip add 10.0.0.1 255.255.255.0,,,int lo1,ip add 11.0.0.1 255.255.255.0,,do show run int loopback0,do show run int loopback1,exit,exit

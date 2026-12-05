@@ -1,0 +1,5 @@
+
+
+
+R01#terminal len 0
+R01#show ip inter
