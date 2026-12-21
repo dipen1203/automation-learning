@@ -1,0 +1,27 @@
+[
+  {
+    "id": 1,
+    "task": "trekking",
+    "completed": false
+  },
+  {
+    "id": 2,
+    "task": "client meeting",
+    "completed": true
+  },
+  {
+    "id": 3,
+    "task": "Bonus",
+    "completed": false
+  },
+  {
+    "id": 4,
+    "task": "All hands meeting",
+    "completed": false
+  },
+  {
+    "id": 5,
+    "task": "Training",
+    "completed": false
+  }
+]

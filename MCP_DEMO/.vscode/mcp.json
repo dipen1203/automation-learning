@@ -1,0 +1,31 @@
+{
+  "servers": {
+    "playwright": {
+      "type": "stdio",
+      "command": "/snap/bin/npx",
+      "args": [
+        "-y",
+        "@playwright/mcp@latest"
+      ]
+    },
+    "todo-list": {
+      "type": "stdio",
+      "command": "/home/dipin/automation-learning/MCP_DEMO/todo_list_apps/.venv/bin/python",
+      "args": [
+        "/home/dipin/automation-learning/MCP_DEMO/todo_list_apps/todo_list_app_simple.py"
+        ]
+      },
+    "NetworkDeviceController": {
+      "type": "stdio",
+      "command": "/snap/bin/uv",
+      "args": [
+        "run",
+        "--with",
+        "mcp[cli],netmiko",
+        "--directory",
+        "/home/dipin/automation-learning/MCP_DEMO/network_controller",
+        "controller.py"
+      ]
+    }
+  }
+}

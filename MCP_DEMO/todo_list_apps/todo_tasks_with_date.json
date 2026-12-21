@@ -1,0 +1,14 @@
+[
+  {
+    "id": 1,
+    "task": "Client meeting",
+    "completed": true,
+    "due": "2026-12-17"
+  },
+  {
+    "id": 2,
+    "task": "Trip",
+    "completed": false,
+    "due": "2026-12-21"
+  }
+]
