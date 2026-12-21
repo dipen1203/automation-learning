@@ -1,0 +1,16 @@
+{
+    "mcpServer": {
+    "ToDoManagerWithDate": {
+      "type": "stdio",
+      "command": "/snap/bin/uv",
+      "args": [
+        "run",
+        "--with",
+        "mcp[cli],dateparcer",
+        "--directory",
+        "/home/dipin/automation-learning/MCP_DEMO/todo_list_apps/",
+        "todo_list_app_with_date.py"
+      ]
+    }
+    }
+}
