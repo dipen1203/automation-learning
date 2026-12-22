@@ -84,7 +84,7 @@ def analyze_config_with_gemini(hostname, config_snippet):
     """
     
     response = client.models.generate_content(
-        model="gemini-2.0-flash-exp", 
+        model="gemini-3.5-flash-lite", 
         contents=prompt,
         config={
             "response_mime_type": "application/json",

@@ -55,7 +55,7 @@ if st.button("Analyze & Generate") and user_input:
             
             try:
                 response = client.models.generate_content(
-                    model="gemini-2.0-flash",
+                    model="gemini-3.5-flash-lite",
                     contents=gatekeeper_prompt,
                     config={
                         "response_mime_type": "application/json",
@@ -88,7 +88,7 @@ if st.button("Analyze & Generate") and user_input:
                 
                 try:
                     response = client.models.generate_content(
-                        model="gemini-2.0-flash",
+                        model="gemini-3.5-flash-lite",
                         contents=expert_prompt,
                         config={
                             "response_mime_type": "application/json",
